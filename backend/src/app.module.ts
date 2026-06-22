@@ -17,6 +17,8 @@ import { VaccineRepository } from './modules/vaccines/vaccine.repository';
 import { InsuranceController } from './modules/insurance/insurance.controller';
 import { InsuranceService } from './modules/insurance/insurance.service';
 import { InsuranceRepository } from './modules/insurance/insurance.repository';
+import { UploadController } from './modules/upload/upload.controller';
+import { UploadService } from './modules/upload/upload.service';
 import { NotificationController } from './modules/notifications/notification.controller';
 import { NotificationService } from './modules/notifications/notification.service';
 import { NotificationScheduler } from './modules/notifications/notification.scheduler';
@@ -39,6 +41,7 @@ import { HealthController } from './health.controller';
     MedicalController,
     VaccineController,
     InsuranceController,
+    UploadController,
     NotificationController,
   ],
   providers: [
@@ -52,6 +55,7 @@ import { HealthController } from './health.controller';
     VaccineRepository,
     InsuranceService,
     InsuranceRepository,
+    UploadService,
     NotificationService,
     NotificationScheduler,
   ],
